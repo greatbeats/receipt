@@ -1,41 +1,47 @@
 <!doctype html>
 <html lang="ko">
 <head>
-  <meta name="google-site-verification" content="I8FKScEIkHF4shh-bbCs0hQVGAIB3r1iFawnaOawWrY" />
+<meta name="google-site-verification" content="I8FKScEIkHF4shh-bbCs0hQVGAIB3r1iFawnaOawWrY" />
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="영수증을 찍으면 지출을 정리해 주는 가계부 앱, 찍어모아">
 <title>찍어모아 - 영수증 가계부</title>
-<style>
-:root{color-scheme:light;--bg:#dfe6e4;--paper:#fff;--ink:#17242b;--mute:#5d6d74;--acc:#0b6e69;--on:#fff}
-@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#10181b;--paper:#1b262a;--ink:#e8efee;--mute:#9aabb0;--acc:#5cc5bb;--on:#08201e}}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,sans-serif;word-break:keep-all}
-main{max-width:460px;margin:24px auto;padding:28px 22px;background:var(--paper)}
-h1{margin:0;font-size:1.7rem}
-h2{font-size:1.05rem;border-top:2px dashed var(--mute);padding-top:18px;margin-top:24px}
-.btn{display:block;text-align:center;background:var(--acc);color:var(--on);padding:15px;border-radius:10px;font-weight:700;text-decoration:none;margin-top:20px}
-a{color:var(--acc)}
-small{color:var(--mute)}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%20role%3D%22img%22%20aria-label%3D%22%EC%B0%8D%EC%96%B4%EB%AA%A8%EC%95%84%20%EC%95%84%EC%9D%B4%EC%BD%98%3A%20%EC%B9%B4%EB%A9%94%EB%9D%BC%20%EB%A0%8C%EC%A6%88%EA%B0%80%20%EB%8B%AC%EB%A6%B0%20%EC%A7%80%EA%B0%91%22%3E%0A%3Crect%20width%3D%22512%22%20height%3D%22512%22%20fill%3D%22%23FFD66B%22/%3E%0A%3Crect%20x%3D%22190%22%20y%3D%22112%22%20width%3D%22132%22%20height%3D%2270%22%20rx%3D%2224%22%20fill%3D%22%230F6B63%22/%3E%0A%3Crect%20x%3D%2296%22%20y%3D%22154%22%20width%3D%22320%22%20height%3D%22250%22%20rx%3D%2256%22%20fill%3D%22%23178A7E%22/%3E%0A%3Cpath%20d%3D%22M96%20222V210c0-31%2025-56%2056-56h208c31%200%2056%2025%2056%2056v12z%22%20fill%3D%22%230F6B63%22/%3E%0A%3Ccircle%20cx%3D%22248%22%20cy%3D%22300%22%20r%3D%2282%22%20fill%3D%22%23FFF8E7%22/%3E%3Ccircle%20cx%3D%22248%22%20cy%3D%22300%22%20r%3D%2255%22%20fill%3D%22%2317343A%22/%3E%3Ccircle%20cx%3D%22270%22%20cy%3D%22278%22%20r%3D%2217%22%20fill%3D%22%23FFFFFF%22/%3E%0A%3Crect%20x%3D%22358%22%20y%3D%22270%22%20width%3D%2276%22%20height%3D%2260%22%20rx%3D%2222%22%20fill%3D%22%23FF8A70%22/%3E%3Ccircle%20cx%3D%22384%22%20cy%3D%22300%22%20r%3D%2210%22%20fill%3D%22%23FFF8E7%22/%3E%0A%3Ccircle%20cx%3D%22140%22%20cy%3D%22340%22%20r%3D%2216%22%20fill%3D%22%23FF8A70%22/%3E%0A%3C/svg%3E">
+<style>body{margin:0;background:#FFF8E7;color-scheme:light}a{color:#0F6B63}</style>
 </head>
 <body>
-<main>
-<h1>찍어모아</h1>
-<p>영수증을 찍으면 카테고리를 나눠 저장하고, 주간·월별·연간 지출을 보여주는 가계부입니다.</p>
-<a class="btn" href="https://github.com/greatbeats/receipt/releases/latest/download/receipt.apk">안드로이드 앱 다운로드</a>
-<small>안드로이드 전용입니다. 아이폰에는 설치할 수 없습니다.</small>
-
-<h2>설치 방법</h2>
-<ol>
-<li>위 버튼을 눌러 APK 파일을 받습니다.</li>
-<li>받은 파일을 열고, 안내가 나오면 ‘출처를 알 수 없는 앱 설치’를 허용합니다. 이 페이지를 알려준 사람을 믿을 수 있을 때만 설치하세요.</li>
-<li>앱을 열고 API 키를 입력합니다.</li>
-</ol>
-
-<h2>API 키 발급</h2>
-<p><a href="https://aistudio.google.com/apikey">Google AI Studio</a>에서 본인 계정으로 키를 만들어 앱에 붙여넣으세요. 결제를 연결하지 않으면 무료 등급(사용 한도 있음)입니다. 키는 다른 사람에게 알려주지 마세요.</p>
-
-<h2>개인정보 안내</h2>
-<p>영수증 사진과 챗봇 질문은 Google Gemini로 전송되며, 무료 등급에서는 제품 개선에 사용될 수 있습니다. 카드번호 등 민감한 정보는 가리고 찍으세요. 지출 기록은 내 휴대폰에만 저장되고, 앱을 삭제하면 사라집니다.</p>
-</main>
+<div style="background:#FFF8E7;color:#17343A;font-family:'Noto Sans KR',system-ui,sans-serif;word-break:keep-all">
+<div style="max-width:1080px;margin:0 auto;padding:28px 24px 40px;display:flex;flex-direction:column;gap:48px">
+<div style="display:flex;align-items:center;gap:12px;font-size:22px;font-weight:700"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="52" height="52" style="border-radius:13px" role="img" aria-label="찍어모아 아이콘: 카메라 렌즈가 달린 지갑">
+<rect width="512" height="512" fill="#FFD66B"/>
+<rect x="190" y="112" width="132" height="70" rx="24" fill="#0F6B63"/>
+<rect x="96" y="154" width="320" height="250" rx="56" fill="#178A7E"/>
+<path d="M96 222V210c0-31 25-56 56-56h208c31 0 56 25 56 56v12z" fill="#0F6B63"/>
+<circle cx="248" cy="300" r="82" fill="#FFF8E7"/><circle cx="248" cy="300" r="55" fill="#17343A"/><circle cx="270" cy="278" r="17" fill="#FFFFFF"/>
+<rect x="358" y="270" width="76" height="60" rx="22" fill="#FF8A70"/><circle cx="384" cy="300" r="10" fill="#FFF8E7"/>
+<circle cx="140" cy="340" r="16" fill="#FF8A70"/>
+</svg><span>찍어모아</span></div>
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:48px">
+<div style="flex:1 1 320px;display:flex;flex-direction:column;align-items:flex-start;gap:24px">
+<span style="background:#FFD66B;border-radius:20px;padding:6px 16px;font-weight:700">영수증 가계부</span>
+<h1 style="margin:0;font-size:52px;line-height:1.25">찰칵 찍으면<br>지출이 차곡차곡</h1>
+<p style="margin:0;font-size:19px;line-height:1.7;color:#4A6065">영수증 사진을 읽어 카테고리별로 정리해요.<br>주간, 월별, 연간 지출을 한눈에 확인하세요.</p>
+<a href="https://github.com/greatbeats/receipt/releases/latest/download/receipt.apk" style="background:#0F6B63;color:#FFFFFF;border-radius:32px;padding:18px 36px;font-size:18px;font-weight:700;text-decoration:none">안드로이드 앱 다운로드</a>
+<span style="font-size:14px;color:#4A6065">안드로이드 전용</span>
+</div>
+<div style="flex:0 1 300px;margin:0 auto;box-sizing:border-box;border:10px solid #17343A;border-radius:44px;background:#FFFFFF;padding:28px 20px;display:flex;flex-direction:column;gap:12px">
+<span style="font-size:13px;color:#4A6065">예시 화면 · 이번 달</span>
+<b style="font-size:34px">320,000원</b>
+<div style="display:flex;justify-content:space-between;font-size:14px"><span>식비</span><b>180,000원</b></div><div style="height:8px;border-radius:4px;background:#EDE6D3"><div style="width:56%;height:8px;border-radius:4px;background:#178A7E"></div></div><div style="display:flex;justify-content:space-between;font-size:14px"><span>생활용품</span><b>90,000원</b></div><div style="height:8px;border-radius:4px;background:#EDE6D3"><div style="width:28%;height:8px;border-radius:4px;background:#178A7E"></div></div><div style="display:flex;justify-content:space-between;font-size:14px"><span>카페·간식</span><b>50,000원</b></div><div style="height:8px;border-radius:4px;background:#EDE6D3"><div style="width:16%;height:8px;border-radius:4px;background:#178A7E"></div></div>
+<div style="margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:8px;text-align:center;font-weight:700"><span style="background:#0F6B63;color:#FFFFFF;border-radius:10px;padding:12px">사진</span><span style="background:#0F6B63;color:#FFFFFF;border-radius:10px;padding:12px">앨범</span></div>
+</div>
+</div>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px">
+<div style="background:#FFFFFF;border-radius:24px;padding:26px"><h2 style="margin:0 0 8px;font-size:20px">1. 설치</h2><p style="margin:0;line-height:1.7;color:#4A6065">APK를 받아 열어요. ‘출처를 알 수 없는 앱’ 허용이 필요해요.</p></div>
+<div style="background:#FFFFFF;border-radius:24px;padding:26px"><h2 style="margin:0 0 8px;font-size:20px">2. 키 입력</h2><p style="margin:0;line-height:1.7;color:#4A6065"><a href="https://aistudio.google.com/apikey">Gemini API 키</a>를 발급해 앱에 붙여넣어요.</p></div>
+<div style="background:#FFFFFF;border-radius:24px;padding:26px"><h2 style="margin:0 0 8px;font-size:20px">3. 찰칵</h2><p style="margin:0;line-height:1.7;color:#4A6065">영수증을 찍고 내용을 확인한 뒤 저장해요.</p></div>
+</div>
+<p style="margin:0;font-size:13px;line-height:1.8;color:#4A6065;text-align:center">영수증 사진과 챗봇 질문은 Google로 전송되며, 무료 등급에서는 제품 개선에 사용될 수 있어요. 지출 기록은 내 휴대폰에만 저장되고, 앱을 삭제하면 사라져요.</p>
+</div></div>
 </body>
 </html>
