@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>영수증 가계부 다운로드</title>
+<style>
+:root{color-scheme:light;--bg:#dfe6e4;--paper:#fff;--ink:#17242b;--mute:#5d6d74;--acc:#0b6e69;--on:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#10181b;--paper:#1b262a;--ink:#e8efee;--mute:#9aabb0;--acc:#5cc5bb;--on:#08201e}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 system-ui,sans-serif;word-break:keep-all}
+main{max-width:460px;margin:24px auto;padding:28px 22px;background:var(--paper)}
+h1{margin:0;font-size:1.7rem}
+h2{font-size:1.05rem;border-top:2px dashed var(--mute);padding-top:18px;margin-top:24px}
+.btn{display:block;text-align:center;background:var(--acc);color:var(--on);padding:15px;border-radius:10px;font-weight:700;text-decoration:none;margin-top:20px}
+a{color:var(--acc)}
+small{color:var(--mute)}
+</style>
+</head>
+<body>
+<main>
+<h1>영수증 가계부</h1>
+<p>영수증을 찍으면 카테고리를 나눠 저장하고, 주간·월별·연간 지출을 보여주는 가계부입니다.</p>
+<a class="btn" href="https://github.com/greatbeats/receipt/releases/latest/download/receipt.apk">안드로이드 앱 다운로드</a>
+<small>안드로이드 전용입니다. 아이폰에는 설치할 수 없습니다.</small>
+
+<h2>설치 방법</h2>
+<ol>
+<li>위 버튼을 눌러 APK 파일을 받습니다.</li>
+<li>받은 파일을 열고, 안내가 나오면 ‘출처를 알 수 없는 앱 설치’를 허용합니다. 이 페이지를 알려준 사람을 믿을 수 있을 때만 설치하세요.</li>
+<li>앱을 열고 API 키를 입력합니다.</li>
+</ol>
+
+<h2>API 키 발급</h2>
+<p><a href="https://aistudio.google.com/apikey">Google AI Studio</a>에서 본인 계정으로 키를 만들어 앱에 붙여넣으세요. 결제를 연결하지 않으면 무료 등급(사용 한도 있음)입니다. 키는 다른 사람에게 알려주지 마세요.</p>
+
+<h2>개인정보 안내</h2>
+<p>영수증 사진과 챗봇 질문은 Google Gemini로 전송되며, 무료 등급에서는 제품 개선에 사용될 수 있습니다. 카드번호 등 민감한 정보는 가리고 찍으세요. 지출 기록은 내 휴대폰에만 저장되고, 앱을 삭제하면 사라집니다.</p>
+</main>
+</body>
+</html>
